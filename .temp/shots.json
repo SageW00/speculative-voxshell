@@ -1,0 +1,7 @@
+[
+ {"tool":"preview.start","input":{}},
+ {"tool":"screenshot","input":{"path":"/","viewport":{"width":1440,"height":900},"fileName":"vox-1440.png"}},
+ {"tool":"screenshot","input":{"path":"/","viewport":{"width":768,"height":1024},"fileName":"vox-768.png"}},
+ {"tool":"screenshot","input":{"path":"/","viewport":{"width":390,"height":844},"fileName":"vox-390.png"}},
+ {"tool":"preview.stop","input":{}}
+]

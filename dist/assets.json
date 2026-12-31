@@ -1,0 +1,35 @@
+{
+  "_app_generated_index-6937cd5a.Dt6ppBQL.css": {
+    "file": "assets/static/app_generated_index-6937cd5a.Dt6ppBQL.css",
+    "src": "_app_generated_index-6937cd5a.Dt6ppBQL.css"
+  },
+  "node_modules/vike/dist/client/runtime-server-routing/entry.js": {
+    "file": "assets/entries/entry-server-routing.Ci0yI2-7.js",
+    "name": "entries/entry-server-routing",
+    "src": "node_modules/vike/dist/client/runtime-server-routing/entry.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "node_modules/vike/dist/client/shared/streamedValues.js",
+      "virtual:vike:page-entry:client:/pages/index"
+    ]
+  },
+  "node_modules/vike/dist/client/shared/streamedValues.js": {
+    "file": "assets/chunks/chunk-DAJTUsUF.js",
+    "name": "streamedValues",
+    "src": "node_modules/vike/dist/client/shared/streamedValues.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "node_modules/vike/dist/client/runtime-server-routing/entry.js"
+    ]
+  },
+  "virtual:vike:page-entry:client:/pages/index": {
+    "file": "assets/entries/pages_index.DXk_YeEK.js",
+    "name": "entries/pages/index",
+    "src": "virtual:vike:page-entry:client:/pages/index",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "css": [
+      "assets/static/app_generated_index-6937cd5a.Dt6ppBQL.css"
+    ]
+  }
+}

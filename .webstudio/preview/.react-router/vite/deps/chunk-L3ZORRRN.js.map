@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../node_modules/warn-once/index.js"],
+  "sourcesContent": ["const DEV = process.env.NODE_ENV !== \"production\";\n\nconst warnings = new Set();\n\nfunction warnOnce(condition, ...rest) {\n  if (DEV && condition) {\n    const key = rest.join(\" \");\n\n    if (warnings.has(key)) {\n      return;\n    }\n\n    warnings.add(key);\n    console.warn(...rest);\n  }\n}\n\nmodule.exports = warnOnce;\n"],
+  "mappings": ";;;;;AAAA;AAAA;AAAA,QAAM,MAAM;AAEZ,QAAM,WAAW,oBAAI,IAAI;AAEzB,aAAS,SAAS,cAAc,MAAM;AACpC,UAAI,OAAO,WAAW;AACpB,cAAM,MAAM,KAAK,KAAK,GAAG;AAEzB,YAAI,SAAS,IAAI,GAAG,GAAG;AACrB;AAAA,QACF;AAEA,iBAAS,IAAI,GAAG;AAChB,gBAAQ,KAAK,GAAG,IAAI;AAAA,MACtB;AAAA,IACF;AAEA,WAAO,UAAU;AAAA;AAAA;",
+  "names": []
+}

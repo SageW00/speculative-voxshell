@@ -1,0 +1,7 @@
+[
+ {"tool":"preview.start","input":{}},
+ {"tool":"screenshot","input":{"path":"/#partners","viewport":{"width":1440,"height":700},"fileName":"vox-partners.png"}},
+ {"tool":"screenshot","input":{"path":"/#resources","viewport":{"width":1440,"height":700},"fileName":"vox-resources.png"}},
+ {"tool":"screenshot","input":{"path":"/","viewport":{"width":390,"height":844},"fileName":"vox-390b.png"}},
+ {"tool":"preview.stop","input":{}}
+]

@@ -1,0 +1,5 @@
+[
+ {"tool":"preview.start","input":{}},
+ {"tool":"screenshot","input":{"path":"/","viewport":{"width":1440,"height":900},"fileName":"vox-1440.png"}},
+ {"tool":"preview.stop","input":{}}
+]
